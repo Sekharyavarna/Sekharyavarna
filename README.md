@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am data analyst <br>upskilling in data analtics<br>upgrading in my career
+I am a data analyst <br>upskilling in data analtics<br>upgrading in my career
 
 
 ## 🌐 Socials:
